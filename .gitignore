@@ -8,6 +8,9 @@
 # Except all .py files
 !*.py
 !*.bin
+__pycache__/
+*.py[cod]
+
 
 # Re-include directories so Git can search them for .md and .py files
 !*/
